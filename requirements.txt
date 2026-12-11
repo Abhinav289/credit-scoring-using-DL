@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn==1.8.0
+tensorflow-cpu
+fastapi
+uvicorn
+streamlit==1.41.0
+protobuf==4.25.3
+pyarrow
+requests
+pydantic
+python-multipart
+matplotlib
+seaborn
